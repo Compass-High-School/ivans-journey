@@ -2,7 +2,7 @@
 
 Welcome to **Ivan's Journey**, a 2D stealth-adventure game built for Compass High School! 
 
-**[➡️ CLICK HERE TO PLAY NOW! ⬅️](https://compass-high-school.github.io/ivans-journey)**
+**[➡️ CLICK HERE TO PLAY NOW! ⬅️](https://games.compasshighschool.com/ivans-journey/)**
 
 ## 📖 Overview
 Help Ivan navigate the treacherous hallways of Compass High! Your goal is to collect all the missing homework assignments without getting caught by the Hall Monitors. Can you graduate with a perfect record?
@@ -126,8 +126,8 @@ pygbag main.py
 ```
 This starts a local server at `http://localhost:8000`.
 
-### Automatic Deployment
-Any push to the `main` branch automatically triggers a GitHub Action (`.github/workflows/main.yml`) that builds the project and deploys it to GitHub Pages.
+### School game site
+Compass Games hosts the current browser edition. This repository preserves the original Python game for local play and learning.
 
 ## 📄 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
